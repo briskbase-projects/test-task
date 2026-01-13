@@ -4,11 +4,11 @@ A complete task management application built with Nuxt 3 (SSR) frontend and Lara
 
 ## Developer Information
 
-**Full Name:** [Your Name]
-**Phone/WhatsApp:** [Your Phone Number]
+**Full Name:** Asad Rafique
+**Phone/WhatsApp:** +923039234045
 **Backend:** Laravel with JWT Authentication
-**GitHub Repository:** [Your GitHub Repo Link]
-**Time Consumed:** [Hours spent on implementation]
+**GitHub Repository:** https://github.com/briskbase-projects/test-task
+**Time Consumed:** 1.5 hours
 
 ## Project Structure
 
